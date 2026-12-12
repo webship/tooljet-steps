@@ -8,3 +8,4 @@ videos/
 *.log
 .DS_Store
 tests/reports/*.txt
+__pycache__/
