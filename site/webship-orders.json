@@ -1,0 +1,1318 @@
+{
+  "app": [
+    {
+      "definition": {
+        "appV2": {
+          "id": "266850ab-0c56-46f6-a91b-72f000ead21d",
+          "type": "front-end",
+          "name": "Webship Orders",
+          "slug": "webship-orders",
+          "isPublic": false,
+          "isMaintenanceOn": false,
+          "icon": "folderupload",
+          "organizationId": "d2fe0542-b035-4eef-aba2-ae22016b9598",
+          "currentVersionId": "8ba8ea43-7765-41d8-a4ae-6e230b238106",
+          "userId": "0f936f2c-b923-4789-94cd-58c4e6397131",
+          "workflowApiToken": null,
+          "workflowEnabled": false,
+          "isInitialisedFromPrompt": false,
+          "appGeneratedFromPrompt": false,
+          "buildMode": "visual",
+          "co_relation_id": "cdb826c7-088b-4c6c-a88b-6c8c67884da8",
+          "buildCompletionEmailSentAt": null,
+          "appBuilderMode": "visual",
+          "aiGenerationMetadata": null,
+          "createdAt": "2026-12-12T19:33:50.902Z",
+          "creationMode": "DEFAULT",
+          "appVersions": [
+            {
+              "id": "8ba8ea43-7765-41d8-a4ae-6e230b238106",
+              "co_relation_id": "cdb826c7-088b-4c6c-a88b-6c8c67884da8",
+              "name": "v1",
+              "definition": null,
+              "globalSettings": {
+                "appInMaintenance": false,
+                "canvasMaxWidth": 100,
+                "canvasMaxWidthType": "%",
+                "canvasMaxHeight": 2400,
+                "canvasBackgroundColor": "var(--cc-appBackground-surface)",
+                "backgroundFxQuery": "",
+                "appMode": "light"
+              },
+              "pageSettings": null,
+              "showViewerNavigation": true,
+              "homePageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "versionType": "version",
+              "appId": "266850ab-0c56-46f6-a91b-72f000ead21d",
+              "currentEnvironmentId": "1c9a062b-d453-4c50-a6bd-42daf8283dec",
+              "promotedFrom": null,
+              "parentVersionId": "f4351cfb-4662-4683-aae6-7d0d3633fb80",
+              "createdBy": "0f936f2c-b923-4789-94cd-58c4e6397131",
+              "status": "PUBLISHED",
+              "description": "",
+              "publishedAt": null,
+              "releasedAt": null,
+              "isStub": false,
+              "branchId": "357edaf7-476d-434b-9c37-1dfb82b4e058",
+              "moduleReferenceId": null,
+              "gitTreeSha": null,
+              "sourceTag": null,
+              "workflowEnabled": false,
+              "isSynced": false
+            }
+          ],
+          "__loaded": true,
+          "isStub": false,
+          "editingVersion": {
+            "id": "8ba8ea43-7765-41d8-a4ae-6e230b238106",
+            "co_relation_id": "cdb826c7-088b-4c6c-a88b-6c8c67884da8",
+            "name": "v2",
+            "definition": null,
+            "globalSettings": {
+              "appInMaintenance": false,
+              "canvasMaxWidth": 100,
+              "canvasMaxWidthType": "%",
+              "canvasMaxHeight": 2400,
+              "canvasBackgroundColor": "var(--cc-appBackground-surface)",
+              "backgroundFxQuery": "",
+              "appMode": "light"
+            },
+            "pageSettings": null,
+            "showViewerNavigation": true,
+            "homePageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+            "versionType": "version",
+            "appId": "266850ab-0c56-46f6-a91b-72f000ead21d",
+            "currentEnvironmentId": "1c9a062b-d453-4c50-a6bd-42daf8283dec",
+            "promotedFrom": null,
+            "parentVersionId": "f4351cfb-4662-4683-aae6-7d0d3633fb80",
+            "createdBy": "0f936f2c-b923-4789-94cd-58c4e6397131",
+            "status": "PUBLISHED",
+            "description": "",
+            "publishedAt": null,
+            "releasedAt": null,
+            "isStub": false,
+            "branchId": "357edaf7-476d-434b-9c37-1dfb82b4e058",
+            "moduleReferenceId": null,
+            "gitTreeSha": null,
+            "sourceTag": null,
+            "slug": "webship-orders",
+            "appName": "Webship Orders",
+            "icon": "folderupload",
+            "isPublic": false,
+            "workflowEnabled": false,
+            "isSynced": false,
+            "createdAt": "2026-12-12T19:44:30.175Z",
+            "updatedAt": "2026-12-12T19:45:11.496Z"
+          },
+          "components": [
+            {
+              "id": "31f39d18-bead-4ffe-8198-09a64dc0655e",
+              "co_relation_id": "9a61829a-d64b-44c6-8623-8a401dec6d6d",
+              "name": "NameInput",
+              "type": "PackComponent",
+              "pageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "Input"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "label": {
+                  "value": "Customer name"
+                },
+                "description": {
+                  "value": ""
+                },
+                "placeholder": {
+                  "value": "Enter text"
+                },
+                "defaultValue": {
+                  "value": ""
+                },
+                "inputType": {
+                  "value": "text"
+                },
+                "showClearBtn": {
+                  "value": "{{false}}"
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "labelColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "helpTextColor": {
+                  "value": "var(--cc-placeholder-text)"
+                },
+                "backgroundColor": {
+                  "value": "var(--cc-surface1-surface)"
+                },
+                "textColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "placeholderColor": {
+                  "value": "var(--cc-placeholder-text)"
+                },
+                "borderColor": {
+                  "value": "var(--cc-default-border)"
+                },
+                "accentColor": {
+                  "value": "var(--cc-primary-brand)"
+                },
+                "errorColor": {
+                  "value": "var(--cc-error-systemStatus)"
+                },
+                "borderRadius": {
+                  "value": ""
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "1520e86d-2d84-471b-931b-05b7fecfe517",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 80,
+                  "left": 7,
+                  "width": 10,
+                  "height": 70,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "31f39d18-bead-4ffe-8198-09a64dc0655e",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "35a556e4-36ba-461e-9b96-6d4f964941de",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 80,
+                  "left": 7,
+                  "width": 10,
+                  "height": 70,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "31f39d18-bead-4ffe-8198-09a64dc0655e",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            },
+            {
+              "id": "794b851c-e0c4-4c6d-8f35-b177ec9f03aa",
+              "co_relation_id": "c38555bc-e9f6-44d5-86bc-216c0c621079",
+              "name": "GreetButton",
+              "type": "PackComponent",
+              "pageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "Button"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "text": {
+                  "value": "Say hello"
+                },
+                "variant": {
+                  "value": "default"
+                },
+                "size": {
+                  "value": "default"
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "backgroundColor": {
+                  "value": "var(--cc-primary-brand)"
+                },
+                "hoverBackgroundColor": {
+                  "value": "var(--cc-primary-brand)"
+                },
+                "textColor": {
+                  "value": "var(--cc-surface1-surface)"
+                },
+                "borderColor": {
+                  "value": "transparent"
+                },
+                "borderRadius": {
+                  "value": ""
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "4b9c6746-06cf-43f2-937e-cb95c9e199f9",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 140,
+                  "left": 15,
+                  "width": 6,
+                  "height": 40,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "794b851c-e0c4-4c6d-8f35-b177ec9f03aa",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "c36f0178-da81-4c9b-a115-b3aa403152e8",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 140,
+                  "left": 15,
+                  "width": 6,
+                  "height": 40,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "794b851c-e0c4-4c6d-8f35-b177ec9f03aa",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            },
+            {
+              "id": "98f74746-c594-44ff-b8f2-e0616951d3e3",
+              "co_relation_id": "c650db6f-d73d-429a-9fd3-0add26a8dc41",
+              "name": "GreetingText",
+              "type": "PackComponent",
+              "pageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "Text"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "text": {
+                  "value": "Typed: {{components.31f39d18-bead-4ffe-8198-09a64dc0655e.value}}"
+                },
+                "tone": {
+                  "value": "paragraph"
+                },
+                "loadingIndicator": {
+                  "value": "spinner"
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "textColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "textAlign": {
+                  "value": "left"
+                },
+                "fontFamily": {
+                  "value": "theme"
+                },
+                "fontWeight": {
+                  "value": ""
+                },
+                "letterSpacing": {
+                  "value": ""
+                },
+                "textTransform": {
+                  "value": "none"
+                },
+                "fontSize": {
+                  "value": ""
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "a5b6f417-5edf-4beb-9e55-9bae8de0de42",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 270,
+                  "left": 15,
+                  "width": 16,
+                  "height": 30,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "98f74746-c594-44ff-b8f2-e0616951d3e3",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "00e2f297-6eed-4ab8-a5d7-1f3eadbfddc4",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 270,
+                  "left": 15,
+                  "width": 16,
+                  "height": 30,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "98f74746-c594-44ff-b8f2-e0616951d3e3",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            },
+            {
+              "id": "ed0e7ada-2761-49a1-a82d-e71fc30c40da",
+              "co_relation_id": "c60cc650-0c18-4517-8da6-267aec40f0c7",
+              "name": "StatusSelect",
+              "type": "PackComponent",
+              "pageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "Select"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "label": {
+                  "value": "Status"
+                },
+                "description": {
+                  "value": ""
+                },
+                "options": {
+                  "value": "{{[{\"label\":\"Pending\",\"value\":\"pending\"},{\"label\":\"Shipped\",\"value\":\"shipped\"},{\"label\":\"Delivered\",\"value\":\"delivered\"}]}}",
+                  "fxActive": true
+                },
+                "allowClear": {
+                  "value": "{{true}}"
+                },
+                "placeholder": {
+                  "value": "Select an option"
+                },
+                "defaultValue": {
+                  "value": ""
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "labelColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "helpTextColor": {
+                  "value": "var(--cc-placeholder-text)"
+                },
+                "backgroundColor": {
+                  "value": "var(--cc-surface1-surface)"
+                },
+                "textColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "placeholderColor": {
+                  "value": "var(--cc-placeholder-text)"
+                },
+                "borderColor": {
+                  "value": "var(--cc-default-border)"
+                },
+                "accentColor": {
+                  "value": "var(--cc-primary-brand)"
+                },
+                "errorColor": {
+                  "value": "var(--cc-error-systemStatus)"
+                },
+                "borderRadius": {
+                  "value": ""
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "9e03e4dc-5f0a-4747-915f-67691243afec",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 340,
+                  "left": 15,
+                  "width": 10,
+                  "height": 70,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "ed0e7ada-2761-49a1-a82d-e71fc30c40da",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "aa6798a2-e08d-41ae-949f-075177257faa",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 340,
+                  "left": 15,
+                  "width": 10,
+                  "height": 70,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "ed0e7ada-2761-49a1-a82d-e71fc30c40da",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            },
+            {
+              "id": "83d8c235-38d0-455e-ad93-99b0a195f64a",
+              "co_relation_id": "dec4992a-8572-4a33-b5fc-e46b99e46c17",
+              "name": "OrdersTable",
+              "type": "PackComponent",
+              "pageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "DataTable"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "data": {
+                  "value": "{{[{\"id\":1,\"customer\":\"Alpha Books\",\"status\":\"Shipped\",\"total\":120},{\"id\":2,\"customer\":\"Beta Foods\",\"status\":\"Pending\",\"total\":45},{\"id\":3,\"customer\":\"Gamma Tools\",\"status\":\"Delivered\",\"total\":300},{\"id\":4,\"customer\":\"Delta Wear\",\"status\":\"Pending\",\"total\":80},{\"id\":5,\"customer\":\"Epsilon Toys\",\"status\":\"Shipped\",\"total\":150}]}}"
+                },
+                "columns": {
+                  "value": "{{[]}}"
+                },
+                "idField": {
+                  "value": "id"
+                },
+                "enablePagination": {
+                  "value": "{{true}}"
+                },
+                "rowsPerPage": {
+                  "value": "{{10}}"
+                },
+                "serverSidePagination": {
+                  "value": "{{false}}"
+                },
+                "totalRecords": {
+                  "value": "{{0}}"
+                },
+                "enablePrevButton": {
+                  "value": "{{true}}"
+                },
+                "enableNextButton": {
+                  "value": "{{true}}"
+                },
+                "displaySearchBox": {
+                  "value": "{{true}}"
+                },
+                "searchPlaceholder": {
+                  "value": "Search\u2026"
+                },
+                "filterLabel": {
+                  "value": "Filter"
+                },
+                "columnsLabel": {
+                  "value": "Columns"
+                },
+                "rowCountLabel": {
+                  "value": "{count} rows"
+                },
+                "noMatchText": {
+                  "value": "No matching rows."
+                },
+                "serverSideSearch": {
+                  "value": "{{false}}"
+                },
+                "enabledSort": {
+                  "value": "{{true}}"
+                },
+                "serverSideSort": {
+                  "value": "{{false}}"
+                },
+                "showFilterButton": {
+                  "value": "{{true}}"
+                },
+                "serverSideFilter": {
+                  "value": "{{false}}"
+                },
+                "allowSelection": {
+                  "value": "{{true}}"
+                },
+                "showBulkSelector": {
+                  "value": "{{false}}"
+                },
+                "highlightSelectedRow": {
+                  "value": "{{true}}"
+                },
+                "disableRowDeselection": {
+                  "value": "{{true}}"
+                },
+                "defaultSelectedRow": {
+                  "value": "{{{}}}"
+                },
+                "hideColumnSelectorButton": {
+                  "value": "{{false}}"
+                },
+                "showDownloadButton": {
+                  "value": "{{false}}"
+                },
+                "showRefreshButton": {
+                  "value": "{{false}}"
+                },
+                "showRowCount": {
+                  "value": "{{true}}"
+                },
+                "cellSize": {
+                  "value": "regular"
+                },
+                "tableType": {
+                  "value": "regular"
+                },
+                "stickyHeader": {
+                  "value": "{{true}}"
+                },
+                "currency": {
+                  "value": "USD"
+                },
+                "locale": {
+                  "value": "en-US"
+                },
+                "dateFormat": {
+                  "value": "DD MMM YYYY"
+                },
+                "badgeColors": {
+                  "value": "{{{}}}"
+                },
+                "emptyText": {
+                  "value": "No results."
+                },
+                "emptyDescription": {
+                  "value": ""
+                },
+                "loadingIndicator": {
+                  "value": "spinner"
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "cardShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "accentColor": {
+                  "value": "var(--cc-primary-brand)"
+                },
+                "backgroundColor": {
+                  "value": "var(--cc-surface1-surface)"
+                },
+                "headerBackgroundColor": {
+                  "value": "var(--cc-surface1-surface)"
+                },
+                "headerTextColor": {
+                  "value": "var(--cc-placeholder-text)"
+                },
+                "textColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "mutedTextColor": {
+                  "value": "var(--cc-placeholder-text)"
+                },
+                "borderColor": {
+                  "value": "var(--cc-default-border)"
+                },
+                "rowHoverColor": {
+                  "value": "var(--cc-surface3-surface)"
+                },
+                "selectedRowColor": {
+                  "value": "var(--cc-primary-brand)"
+                },
+                "stripedRowColor": {
+                  "value": "var(--cc-surface3-surface)"
+                },
+                "borderRadius": {
+                  "value": ""
+                },
+                "fontSize": {
+                  "value": 14
+                },
+                "headerCasing": {
+                  "value": "none"
+                },
+                "showBorder": {
+                  "value": "{{true}}"
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "c20d6b73-5fe7-4c0d-ae94-b3dee7ee8c5c",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 520,
+                  "left": 7,
+                  "width": 30,
+                  "height": 440,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "83d8c235-38d0-455e-ad93-99b0a195f64a",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "3debfdaa-b7ce-4c81-b314-501ec45b1e7c",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 520,
+                  "left": 7,
+                  "width": 30,
+                  "height": 440,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "83d8c235-38d0-455e-ad93-99b0a195f64a",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            },
+            {
+              "id": "7089a1c7-faf4-4601-a5b8-ac8ba647d110",
+              "co_relation_id": "5ec84e7d-1557-4322-bba9-f2e1cf05d500",
+              "name": "SelectedText",
+              "type": "PackComponent",
+              "pageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "Text"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "text": {
+                  "value": "Selected: {{components.83d8c235-38d0-455e-ad93-99b0a195f64a.selectedRow.customer}}"
+                },
+                "tone": {
+                  "value": "paragraph"
+                },
+                "loadingIndicator": {
+                  "value": "spinner"
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "textColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "textAlign": {
+                  "value": "left"
+                },
+                "fontFamily": {
+                  "value": "theme"
+                },
+                "fontWeight": {
+                  "value": ""
+                },
+                "letterSpacing": {
+                  "value": ""
+                },
+                "textTransform": {
+                  "value": "none"
+                },
+                "fontSize": {
+                  "value": ""
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "2d1311aa-a5ae-4616-b265-fe9c2d02c17c",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 150,
+                  "left": 24,
+                  "width": 16,
+                  "height": 30,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "7089a1c7-faf4-4601-a5b8-ac8ba647d110",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "5b8d2030-9de3-4cdd-b0a7-9974019c6963",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 150,
+                  "left": 24,
+                  "width": 16,
+                  "height": 30,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "7089a1c7-faf4-4601-a5b8-ac8ba647d110",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            },
+            {
+              "id": "c57c4918-a9aa-4d49-899a-8a5ed96b33e2",
+              "co_relation_id": "f3f3c300-2570-4c0b-ab63-39ee65e2feba",
+              "name": "DetailsDialog",
+              "type": "PackComponent",
+              "pageId": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "Dialog"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "triggerText": {
+                  "value": "Order details"
+                },
+                "triggerVariant": {
+                  "value": "outline"
+                },
+                "title": {
+                  "value": "Order details"
+                },
+                "description": {
+                  "value": "Customer: {{components.83d8c235-38d0-455e-ad93-99b0a195f64a.selectedRow.customer}}"
+                },
+                "confirmText": {
+                  "value": "Done"
+                },
+                "cancelText": {
+                  "value": "Close"
+                },
+                "destructive": {
+                  "value": "{{false}}"
+                },
+                "showBody": {
+                  "value": "{{false}}"
+                },
+                "showFooter": {
+                  "value": "{{true}}"
+                },
+                "bodyHeight": {
+                  "value": "{{240}}"
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "buttonColor": {
+                  "value": "var(--cc-surface1-surface)"
+                },
+                "buttonTextColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "dialogBackground": {
+                  "value": "var(--cc-surface1-surface)"
+                },
+                "dialogRadius": {
+                  "value": ""
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "b955a165-3fb7-4fd2-98f4-aa55c193c6b5",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 400,
+                  "left": 24,
+                  "width": 7,
+                  "height": 40,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "c57c4918-a9aa-4d49-899a-8a5ed96b33e2",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "216b74b9-38fc-4a0d-8aeb-245c49964f4d",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 400,
+                  "left": 24,
+                  "width": 7,
+                  "height": 40,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "c57c4918-a9aa-4d49-899a-8a5ed96b33e2",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            },
+            {
+              "id": "c51399fa-2b11-4a60-ba39-201dfc1aed28",
+              "co_relation_id": "64b30f0f-19ab-4fd2-a8c4-540347f6367c",
+              "name": "AboutText",
+              "type": "PackComponent",
+              "pageId": "7e1c6f51-1121-4896-bd8c-72ad295fd010",
+              "parent": null,
+              "properties": {
+                "pack": {
+                  "value": "shadcn"
+                },
+                "componentName": {
+                  "value": "Text"
+                },
+                "visibility": {
+                  "value": "{{true}}"
+                },
+                "collapseWhenHidden": {
+                  "value": "{{false}}"
+                },
+                "loadingState": {
+                  "value": "{{false}}"
+                },
+                "disabledState": {
+                  "value": "{{false}}"
+                },
+                "dynamicHeight": {
+                  "value": "{{false}}"
+                },
+                "text": {
+                  "value": "Orders of the Webship test app"
+                },
+                "tone": {
+                  "value": "paragraph"
+                },
+                "loadingIndicator": {
+                  "value": "spinner"
+                }
+              },
+              "general": {},
+              "styles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                },
+                "textColor": {
+                  "value": "var(--cc-primary-text)"
+                },
+                "textAlign": {
+                  "value": "left"
+                },
+                "fontFamily": {
+                  "value": "theme"
+                },
+                "fontWeight": {
+                  "value": ""
+                },
+                "letterSpacing": {
+                  "value": ""
+                },
+                "textTransform": {
+                  "value": "none"
+                },
+                "fontSize": {
+                  "value": ""
+                }
+              },
+              "generalStyles": {
+                "boxShadow": {
+                  "value": "0px 0px 0px 0px #00000040"
+                }
+              },
+              "displayPreferences": {
+                "showOnDesktop": {
+                  "value": "{{true}}"
+                },
+                "showOnMobile": {
+                  "value": "{{false}}"
+                }
+              },
+              "validation": {},
+              "layouts": [
+                {
+                  "id": "1b78121d-85d1-45df-9e39-45cf2707ea80",
+                  "co_relation_id": null,
+                  "type": "desktop",
+                  "top": 120,
+                  "left": 12,
+                  "width": 16,
+                  "height": 30,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "c51399fa-2b11-4a60-ba39-201dfc1aed28",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                },
+                {
+                  "id": "1fd254e1-b23e-44bf-9031-937544ea1eb4",
+                  "co_relation_id": null,
+                  "type": "mobile",
+                  "top": 120,
+                  "left": 12,
+                  "width": 16,
+                  "height": 30,
+                  "widthPx": null,
+                  "fillWidth": null,
+                  "grow": null,
+                  "minWidthPx": null,
+                  "componentId": "c51399fa-2b11-4a60-ba39-201dfc1aed28",
+                  "dimensionUnit": "count",
+                  "updatedAt": "2026-12-12T19:44:30.172Z"
+                }
+              ]
+            }
+          ],
+          "pages": [
+            {
+              "id": "dfc01ed6-30ad-46f7-8247-6fdfb36ffdbb",
+              "name": "Home",
+              "handle": "home",
+              "index": 1,
+              "disabled": false,
+              "hidden": false,
+              "icon": null,
+              "autoComputeLayout": false,
+              "appVersionId": "8ba8ea43-7765-41d8-a4ae-6e230b238106",
+              "pageGroupIndex": null,
+              "pageGroupId": null,
+              "isPageGroup": false,
+              "url": null,
+              "openIn": "new_tab",
+              "type": "default",
+              "pageHeader": null,
+              "pageFooter": null,
+              "variables": null,
+              "appId": "266850ab-0c56-46f6-a91b-72f000ead21d",
+              "targetCorelationId": null,
+              "co_relation_id": null
+            },
+            {
+              "id": "7e1c6f51-1121-4896-bd8c-72ad295fd010",
+              "name": "About",
+              "handle": "about",
+              "index": 2,
+              "disabled": false,
+              "hidden": false,
+              "icon": null,
+              "autoComputeLayout": false,
+              "appVersionId": "8ba8ea43-7765-41d8-a4ae-6e230b238106",
+              "pageGroupIndex": null,
+              "pageGroupId": null,
+              "isPageGroup": false,
+              "url": null,
+              "openIn": "new_tab",
+              "type": "default",
+              "pageHeader": {
+                "border": "var(--cc-weak-border)",
+                "height": 60,
+                "showOnMobile": false,
+                "showOnDesktop": false,
+                "backgroundColor": "var(--cc-surface1-surface)"
+              },
+              "pageFooter": {
+                "border": "var(--cc-weak-border)",
+                "height": 60,
+                "showOnMobile": false,
+                "showOnDesktop": false,
+                "backgroundColor": "var(--cc-surface1-surface)"
+              },
+              "variables": null,
+              "appId": "",
+              "targetCorelationId": null,
+              "co_relation_id": null
+            }
+          ],
+          "events": [
+            {
+              "id": "3808e376-41f0-4362-af49-0751f806f8d0",
+              "name": "Event #1",
+              "index": 0,
+              "event": {
+                "eventId": "onClick",
+                "message": "Hello {{components.31f39d18-bead-4ffe-8198-09a64dc0655e.value}}",
+                "actionId": "show-alert",
+                "alertType": "success",
+                "component": "GreetButton"
+              },
+              "sourceId": "794b851c-e0c4-4c6d-8f35-b177ec9f03aa",
+              "target": "component",
+              "appVersionId": "8ba8ea43-7765-41d8-a4ae-6e230b238106",
+              "co_relation_id": null
+            }
+          ],
+          "dataQueries": [],
+          "dataSources": [],
+          "dataQueryFolders": [],
+          "dataQueryFolderMappings": [],
+          "appEnvironments": [
+            {
+              "id": "1c9a062b-d453-4c50-a6bd-42daf8283dec",
+              "organizationId": "d2fe0542-b035-4eef-aba2-ae22016b9598",
+              "name": "development",
+              "isDefault": false,
+              "priority": 1,
+              "enabled": true
+            },
+            {
+              "id": "cdb65215-7827-4dc9-99cd-c509183633ee",
+              "organizationId": "d2fe0542-b035-4eef-aba2-ae22016b9598",
+              "name": "staging",
+              "isDefault": false,
+              "priority": 2,
+              "enabled": true
+            },
+            {
+              "id": "1dafea39-43b8-4f06-ba20-f7d4c5e2365b",
+              "organizationId": "d2fe0542-b035-4eef-aba2-ae22016b9598",
+              "name": "production",
+              "isDefault": true,
+              "priority": 3,
+              "enabled": true
+            }
+          ],
+          "dataSourceOptions": [],
+          "schemaDetails": {
+            "multiPages": true,
+            "multiEnv": true,
+            "globalDataSources": true
+          },
+          "modules": []
+        }
+      }
+    }
+  ],
+  "tooljet_version": "4.0.13-ce-lts"
+}
