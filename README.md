@@ -4,6 +4,10 @@
 
 [![Test](https://github.com/webship/tooljet-steps/actions/workflows/test.yml/badge.svg)](https://github.com/webship/tooljet-steps/actions/workflows/test.yml)
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/tooljet-steps) · [GitHub](https://github.com/webship/tooljet-steps) · [Issues](https://github.com/webship/tooljet-steps/issues) · [Changelog](https://github.com/webship/tooljet-steps/blob/2.0.x/CHANGELOG.md) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for testing ToolJet, the open-source low-code builder of internal apps (its Community
 Edition, AGPL-3.0), with [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation harness built
 on Playwright and Cucumber-js. The pack covers what people do on the site and in the apps they build there:
@@ -158,6 +162,16 @@ npx cucumber-js tests/features/app.feature                     # one feature
 CUCUMBER_TAGS=@editor npx cucumber-js                          # one tag
 ```
 
+## Install
+
+```bash
+npm install --save-dev webship-js @webship-js/tooljet-steps
+```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-tooljet`](https://github.com/webship/workspace-tooljet) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-tooljet#install).
+
 ## Steps
 
 Each step's JSDoc in [`tests/step-definitions/`](tests/step-definitions) gives five ways to write it and what it says
@@ -249,6 +263,18 @@ when it fails.
   address."); an address that is not one is refused under the field ("Email is not valid") before anything is sent.
 - An End-user who opens an app's editor by its address is sent to "Restricted access" ("You don’t have access to this
   app"); one who opens the workspace settings is sent back to the dashboard.
+
+## Users and roles
+
+The accounts this suite signs in as, each with a real role of ToolJet (the build makes them with its own tools).
+
+| User | Role in ToolJet | What they can do |
+| --- | --- | --- |
+| `administrator` | Admin | Workspace, users, everything |
+| `builder` | Builder | Builds and releases apps |
+| `enduser` | End-user | Uses released apps |
+
+Roles as ToolJet documents them: https://docs.tooljet.com/docs/user-management/role-based-access/user-roles
 
 ## Test users
 
