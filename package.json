@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/tooljet-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for low-code app builders of the open-source ToolJet kind, a pack for webship-js (Playwright and Cucumber): signing in and its refusals, the workspace and its apps, its users and their roles, the app builder (dragging a component onto the canvas, setting its properties, pages, releasing), and a released app (fields, buttons, messages, texts, tables, dialogs and pages). What a scenario makes is removed at its end.",
   "main": "tests/step-definitions/tooljet-helpers.js",
   "files": [
